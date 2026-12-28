@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jeecg Development Mode",
+    "description": "A Java 8 / JeecgBoot 3.4.4 development preset with a bundled Jeecg playbook and a read-only module scanner.",
+    "detail": "docs/DETAIL.md"
+  }
+}
